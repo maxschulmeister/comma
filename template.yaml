@@ -80,7 +80,7 @@ Resources:
         ZipFile: |
           exports.handler = async () => ({ statusCode: 503, body: "comma is not deployed yet" })
       Handler: index.handler
-      Runtime: nodejs22.x
+      Runtime: nodejs26.x
       Architectures: [arm64]
       MemorySize: 512
       Timeout: 15
